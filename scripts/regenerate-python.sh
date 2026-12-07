@@ -60,10 +60,10 @@ done < "$scratch/layout"
 (("${#selected_outputs[@]}" > 0))
 "$cli" translate-batch \
     --package-prefix io.github.kotlinmania.requests \
-    --source-root "$source_root"
-    --external-root "certifi:io.github.kotlinmania.certifi=$root/../kmpy-certifi/tmp/certifi-2026.11.20/certifi"
-    --external-root "charset_normalizer:io.github.kotlinmania.charsetnormalizer=$root/../kmpy-charset-normalizer/tmp/charset_normalizer-3.5.3/src/charset_normalizer"
-    --external-root "idna:io.github.kotlinmania.idna=$root/../kmpy-idna/tmp/idna-3.21/idna"
+    --source-root "$source_root" \
+    --external-root "certifi:io.github.kotlinmania.certifi=$root/../kmpy-certifi/tmp/certifi-2026.11.20/certifi" \
+    --external-root "charset_normalizer:io.github.kotlinmania.charsetnormalizer=$root/../kmpy-charset-normalizer/tmp/charset_normalizer-3.5.3/src/charset_normalizer" \
+    --external-root "idna:io.github.kotlinmania.idna=$root/../kmpy-idna/tmp/idna-3.21/idna" \
     --external-root "urllib3:io.github.kotlinmania.urllib3=$root/../kmpy-urllib3/tmp/urllib3-2.8.0/src/urllib3" \
     --output-root "$scratch" \
     --provenance-prefix "$provenance_prefix" \
